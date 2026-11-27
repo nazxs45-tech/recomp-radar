@@ -1,0 +1,1 @@
+RECOMP RADAR - public project directory. Data sources: Sharmaier/juegos-decomp-lista (CC0), SamidyFR/Game-Decompilations, BlueInterlude/awesome-recompilations, GitHub public metadata. No game files hosted. Release metadata is not a guarantee of playability.
